@@ -64,7 +64,7 @@ void main() {
   init_mem(Mem);
   init_regs(Regs);
   simulate(Mem, Regs);
-  // don't come her, but if we do
+  // dont come her, but if we do
   PrintString("Simulation went to 0\n");
   Exit();
 }
@@ -159,7 +159,7 @@ void simulate(uint16_t* Mem, uint16_t* Regs) {
 
 //-------- Syscalls ------------
 
-#if 0
+#if 1
 // variant for CompSys simulator compiled with CompSys cross-compiler
 
 #include "lib.h"
